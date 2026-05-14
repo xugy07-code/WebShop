@@ -12,6 +12,15 @@ echo "📚 WebShop 中文文档"
 echo "   文档目录：$DOCS_DIR"
 echo "   访问地址：http://localhost:$PORT"
 echo ""
+echo "   目录结构："
+echo "   ├── architecture/  系统架构"
+echo "   ├── flow/          交互流程 & 奖励机制"
+echo "   ├── tech/          技术栈 & 搜索引擎"
+echo "   ├── core-code/     核心代码解析"
+echo "   ├── training/      训练体系 & 工具调用"
+echo "   ├── refactor/      简化分析 & 重构方案"
+echo "   └── integration/   Target 平台整合"
+echo ""
 
 # 检查 docsify-cli 是否安装
 if ! command -v docsify &> /dev/null; then
